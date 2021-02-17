@@ -30,7 +30,7 @@ class LeaguesAPI(RiotAPIService):
     @get.register(LeagueEntriesDto)
     @validate_query(_validate_get_league_entries_query, convert_region_to_platform)
     def get_league_entries_list(self, query: MutableMapping[str, Any], context: PipelineContext = None) -> LeagueEntriesDto:
-        url = "https://{platform}.api.riotgames.com/lol/league/v4/entries/{queue}/{tier}/{division}".format(
+        url = "https://{platform}.api.riotgames.com/lol/league-exp/v4/entries/{queue}/{tier}/{division}".format(
             platform=query["platform"].value.lower(),
             queue=query["queue"].value,
             tier=query["tier"].value,
