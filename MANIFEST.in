@@ -1,0 +1,6 @@
+include kogmaw/_configuration/default.json
+include kogmaw/_configuration/all_plugins.json
+include kogmaw/profile_icon_names.json
+include kogmaw/transformers/*.py
+include kogmaw/patches.json
+include kogmaw/resources/summonersRiftAreas.png
